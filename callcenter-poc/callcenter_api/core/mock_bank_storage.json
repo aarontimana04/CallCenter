@@ -1,0 +1,16 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "dni": "12345678",
+      "full_name": "Juan P\u00e9rez",
+      "phone": "+51911111111",
+      "account": "001-123",
+      "condition": "DEBTOR",
+      "comments": "mora 60d",
+      "balance": "350.00",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  ],
+  "payments": []
+}
